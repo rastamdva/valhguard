@@ -1,0 +1,9 @@
+ValhGuard
+Copyright (c) 2026 ValhGuard contributors
+
+Этот проект создан на основе открытого проекта hearthwatch
+(https://github.com/Spokator/hearthwatch), лицензия MIT,
+Copyright (c) 2026 Spokator. Текст лицензии сохранён в файле LICENSE.
+
+Из исходного проекта удалены модули города, живого мира, арены и
+портала игрока, а интерфейс и часть серверной логики переработаны.

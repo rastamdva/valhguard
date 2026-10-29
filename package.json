@@ -1,0 +1,39 @@
+{
+  "name": "valhguard",
+  "version": "1.0.0",
+  "main": "server/index.js",
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\"",
+    "dev": "vite",
+    "build": "vite build",
+    "start": "node server/index.js"
+  },
+  "keywords": [
+    "valheim",
+    "admin",
+    "rcon"
+  ],
+  "author": "ValhGuard",
+  "license": "MIT",
+  "description": "ValhGuard — админ-панель выделенного сервера Valheim на русском языке",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@fastify/cookie": "^11.1.2",
+    "@fastify/multipart": "^10.1.1",
+    "@fastify/rate-limit": "^11.2.0",
+    "@fastify/static": "^10.1.3",
+    "fastify": "^5.12.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.1",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^1.46.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "react-router-dom": "^7.18.3",
+    "tailwindcss": "^4.3.3",
+    "vite": "^8.3.0"
+  }
+}

@@ -1,0 +1,18 @@
+# Панель ValhGuard. Запуск: docker compose up -d --build
+# Веб-интерфейс: http://<хост>:3012
+services:
+  valhguard:
+    build: .
+    image: valhguard:local
+    container_name: valhguard
+    restart: unless-stopped
+    ports:
+      # Порт панели на хосте. Для доступа только с этой машины: "127.0.0.1:3012:4000".
+      - "3012:4000"
+    volumes:
+      # Пользователи панели, журнал действий, настройки (panel.env).
+      - ./data:/app/data
+      # Журнал сервера Valheim (только чтение): папка с valheim.log.
+      - ${VALHEIM_LOG_DIR:-./logs}:/app/data/logs:ro
+    environment:
+      VG_MODE: systemd
